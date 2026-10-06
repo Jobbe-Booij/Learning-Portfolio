@@ -1,4 +1,4 @@
-<img width="625" height="906" alt="image" src="https://github.com/user-attachments/assets/bfe67fce-e51c-4e4b-8cef-a00c8eac4268" /># Learning-Portfolio
+
 My name is Jobbe Booij and this repository will be used for my portfolio.(replace with deisgned img later)
 
 
