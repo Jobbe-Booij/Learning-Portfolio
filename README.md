@@ -1,4 +1,4 @@
-# Learning-Portfolio
+<img width="625" height="906" alt="image" src="https://github.com/user-attachments/assets/bfe67fce-e51c-4e4b-8cef-a00c8eac4268" /># Learning-Portfolio
 My name is Jobbe Booij and this repository will be used for my portfolio.(replace with deisgned img later)
 
 
@@ -106,3 +106,8 @@ These are some of the skills I've picked up;
 <Details>
 <Summary>(Other)</Summary>     Intermediate; People skills, Customer Service
 </Details>
+
+
+
+# Contact Information
+• 47ndrant.cleanslate@gmail.com
