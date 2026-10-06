@@ -21,8 +21,8 @@ I chose GitHub as my portfolio to display my coding skills as programming is wha
 
 
 # Previous Projects
-
-This is the code of my project for a module of my study "Walking Simulator";
+<Details>
+<Summary>This is the code of my project for a module of my study "Walking Simulator";</Summary>
 
 ///
 
@@ -37,7 +37,7 @@ Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu 
 Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
 ///
-
+</Details>
 
 The links to the concept and artwork I worked on for this game;
 
