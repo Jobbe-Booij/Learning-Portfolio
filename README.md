@@ -39,17 +39,19 @@ Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deseru
 ///
 </Details>
 
-The links to the concept and artwork I worked on for this game;
+<Details>
+<Summary>The links to the concept and artwork I worked on for this game;</Summary>
 
 ///
 
 LoremIpsumdolorsitamet.com, consecteturadipiscingelit.com, seddoeiusmodtemporincididuntutlaboreetdoloremagnaaliqua.com
 
 ///
-
+</Details>
 
 -----------------------------------------------------------------------
-This is the code of my project for a module of my study "Bullet Hell";
+<Details>
+<Summary>This is the code of my project for a module of my study "Bullet Hell";</Summary>
 
 ///
 
@@ -64,11 +66,14 @@ Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu 
 Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
 ///
+</Details>
 
-The links to the concept and artwork I worked on for this game;
+<Details>
+<Summary>The links to the concept and artwork I worked on for this game;</Summary>
 
 ///
 
 LoremIpsumdolorsitamet.com, consecteturadipiscingelit.com, seddoeiusmodtemporincididuntutlaboreetdoloremagnaaliqua.com
 
 ///
+</Details>
