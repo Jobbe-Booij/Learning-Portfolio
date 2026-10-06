@@ -77,3 +77,32 @@ LoremIpsumdolorsitamet.com, consecteturadipiscingelit.com, seddoeiusmodtemporinc
 
 ///
 </Details>
+
+# Experience
+<Details>
+<Summary>My prior experience(s); </Summary>
+From 2020-2022 I studied MBO Niveau 4 Software Development. During which I learnt how to write with HTML/CSS, SQL Databases, PHP, Javascript, and C#.
+  
+From 2022-2023 I studied inland maritime for a short term, after quitting that I joined a course to find something suited to me. During this time I learned I'm a quick and flexible learner.
+
+From 2023-2025 I attempted to get into CMGT through the 21+ test. I learnt my mathematical skills weren't trained enough.
+
+From 2025-2026 I studied mathematics at VAVO for a certificate to enter my desired course. I learnt that I'm better suited to learning mathematics than I initially thought.
+</Details>
+
+
+# Skills
+
+These are some of the skills I've picked up;
+
+<Details>
+<Summary>(Languages)</Summary> Intermediate; HTML/CSS, SQL, Javascript.
+            Beginner; C#, C++.
+</Details>
+<Details>
+<Summary>(Tools)</Summary>     Intermediate; Photoshop, Visual Studio(Code).
+            Beginner; Unity, Unreal Engine.
+</Details>
+<Details>
+<Summary>(Other)</Summary>     Intermediate; People skills, Customer Service
+</Details>
